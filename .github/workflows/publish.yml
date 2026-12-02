@@ -1,0 +1,19 @@
+name: Publish updated posts
+
+on:
+  push:
+    branches: [posts]
+    paths:
+      - 'source/**'
+
+permissions:
+  actions: write
+
+jobs:
+  request-publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Run Pages workflow on main
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main

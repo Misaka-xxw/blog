@@ -3,13 +3,15 @@ name: Publish blog
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: blog-pages
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'blog-pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -18,7 +20,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
@@ -35,10 +36,12 @@ jobs:
           cp -a blog-content/source ./source
           npm run build
       - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
         with:
           path: public
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:

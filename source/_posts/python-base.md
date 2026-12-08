@@ -1,7 +1,7 @@
 ---
 title: python-base
 date: 2025-05-31 13:32:21
-updated: "2026-03-09T23:07:04+08:00"
+updated: 2026-03-09 23:07:04
 tags: [Python]
 categories: [Python]
 mathjax: true

@@ -1,7 +1,7 @@
 ---
 title: pip微记录：更新、设置镜像源和依赖
 date: 2024-05-16 23:44:56
-updated: "2025-01-21T15:49:39+08:00"
+updated: 2025-01-21 15:49:39
 tags: [Python]
 categories: [Python]
 ---

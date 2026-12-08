@@ -1,7 +1,7 @@
 ---
 title: git速查表和提交标准
 date: 2024-05-16 23:44:56
-updated: "2025-01-21T15:45:53+08:00"
+updated: 2025-01-21 15:45:53
 tags: [Git]
 categories: [Git]
 ---

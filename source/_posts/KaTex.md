@@ -1,7 +1,7 @@
 ---
 title: KaTex
 date: 2025-05-11 13:20:05
-updated: "2026-03-05T15:57:55+08:00"
+updated: 2026-03-05 15:57:55
 tags: [Latex]
 categories: [杂项]
 mathjax: true

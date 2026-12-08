@@ -1,7 +1,7 @@
 ---
 title: pyqt6与sqlite3的微记录
 date: 2024-01-22 22:19:57
-updated: "2025-01-21T15:27:26+08:00"
+updated: 2025-01-21 15:27:26
 tags: [Python]
 categories: [Python]
 ---

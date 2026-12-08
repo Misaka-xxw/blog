@@ -1,7 +1,7 @@
 ---
 title: 模拟退火算法
 date: 2025-12-05 14:57:01
-updated: "2026-06-08T13:29:55+08:00"
+updated: 2026-06-08 13:29:55
 tags: [模拟退火, 计算智能]
 categories: [数据结构与算法]
 mathjax: true

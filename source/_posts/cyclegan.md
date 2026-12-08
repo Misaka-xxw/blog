@@ -1,7 +1,7 @@
 ---
 title: GAN、Pix2pix 与 CycleGAN 论文阅读笔记
 date: 2025-12-05 14:57:01
-updated: "2026-03-04T19:50:18+08:00"
+updated: 2026-03-04 19:50:18
 tags: [AI]
 categories: [AI]
 mathjax: true

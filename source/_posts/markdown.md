@@ -1,7 +1,7 @@
 ---
 title: Markdown最基础格式
 date: 2024-09-27 9:15:36
-updated: "2026-03-05T15:14:44+08:00"
+updated: 2026-03-05 15:14:44
 tags: [Markdown]
 categories: [杂项]
 ---

@@ -2,7 +2,7 @@
 layout: pages
 title: 删commit记录
 date: 2024-05-16 14:45:51
-updated: "2025-01-21T14:37:13+08:00"
+updated: 2025-01-21 14:37:13
 tags: [Git]
 categories: [Git]
 ---

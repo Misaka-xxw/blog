@@ -1,7 +1,7 @@
 ---
 title: 简单遗传算法
 date: 2025-12-05 14:57:02
-updated: "2026-03-04T19:51:36+08:00"
+updated: 2026-03-04 19:51:36
 tags: [遗传算法, 计算智能]
 categories: [数据结构与算法]
 mathjax: true

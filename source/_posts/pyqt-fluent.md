@@ -1,7 +1,7 @@
 ---
 title: pyqt5前端框架与Fluent Design 风格组件库小记录
 date: 2024-11-04 18:20:46
-updated: "2025-01-21T19:32:15+08:00"
+updated: 2025-01-21 19:32:15
 tags: [Python]
 categories: [Python]
 ---

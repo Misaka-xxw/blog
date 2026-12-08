@@ -1,7 +1,7 @@
 ---
 title: 线性规划
 date: 2026-08-03 21:51:42
-updated: "2026-09-01T21:58:41+08:00"
+updated: 2026-09-01 21:58:41
 tags: [线性规划]
 categories: [数据结构与算法]
 mathjax: true

@@ -1,7 +1,7 @@
 ---
 title: cx_Freeze:Python打包成可执行文件
 date: 2024-11-04 18:20:46
-updated: "2025-01-21T19:04:59+08:00"
+updated: 2025-01-21 19:04:59
 tags: [Python]
 categories: [Python]
 ---

@@ -1,7 +1,7 @@
 ---
 title: 数据库系统原理期末笔记
 date: 2025-05-11 00:12:34
-updated: "2026-07-29T17:00:20+08:00"
+updated: 2026-07-29 17:00:20
 tags: [数据库]
 categories: [数据库]
 mathjax: true

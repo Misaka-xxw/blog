@@ -1,7 +1,7 @@
 ---
 title: Bentley-Ottmann线段求交算法
 date: 2025-10-11 19:50:15
-updated: "2026-03-04T19:47:15+08:00"
+updated: 2026-03-04 19:47:15
 tags: [计算几何]
 categories: [数据结构与算法]
 ---

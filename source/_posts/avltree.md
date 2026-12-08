@@ -1,6 +1,7 @@
 ---
 title: Avl树
 date: 2025-10-01 21:30:55
+updated: "2025-10-23T00:02:06+08:00"
 tags: [数据结构与算法, 树]
 categories: [数据结构与算法]
 mathjax: true

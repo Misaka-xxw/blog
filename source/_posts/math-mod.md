@@ -1,6 +1,7 @@
 ---
 title: 求模，求余
 date: 2025-05-12 22:38:24
+updated: "2026-03-10T16:18:08+08:00"
 tags: [数据结构与算法, 数论]
 categories: [数据结构与算法]
 mathjax: true

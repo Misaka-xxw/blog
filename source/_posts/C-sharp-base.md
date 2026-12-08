@@ -1,6 +1,7 @@
 ---
 title: C# base
 date: 2026-07-18 15:17:06
+updated: "2026-07-20T01:01:56+08:00"
 tags: [C#]
 categories: [编程语言]
 mathjax: true

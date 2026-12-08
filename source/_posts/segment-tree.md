@@ -1,6 +1,7 @@
 ---
 title: 线段树
 date: 2025-02-02 17:34:22
+updated: "2025-02-19T23:28:30+08:00"
 tags: [数据结构与算法, 线段树, 树]
 categories: [数据结构与算法]
 mathjax: true

@@ -1,6 +1,7 @@
 ---
 title: PHT-CAD论文阅读笔记
 date: 2025-12-05 14:57:00
+updated: "2026-03-04T19:19:46+08:00"
 tags: [AI]
 categories: [AI]
 mathjax: true

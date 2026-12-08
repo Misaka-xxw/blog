@@ -1,6 +1,7 @@
 ---
 title: 计算机中的数
 date: 2026-09-01 21:46:33
+updated: "2026-11-02T15:46:29+08:00"
 tags: [计算机组成原理]
 categories: [计算机组成原理]
 mathjax: true

@@ -1,6 +1,7 @@
 ---
 title: 最小生成树
 date: 2026-03-18 16:53:56
+updated: "2026-07-16T12:30:04+08:00"
 tags: [数据结构与算法, 树]
 categories: [数据结构与算法]
 mathjax: true

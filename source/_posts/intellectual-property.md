@@ -1,6 +1,7 @@
 ---
 title: 知识产权与标准化基础知识
 date: 2025-05-12 18:50:46
+updated: "2026-07-30T18:38:04+08:00"
 tags: [知识产权]
 categories: [杂项]
 mathjax: true

@@ -1,6 +1,7 @@
 ---
 title: windows环境下给esp8266刷Micropython
 date: 2025-04-08 09:31:57
+updated: "2025-05-10T22:17:49+08:00"
 tags: [MicroPython, esp, 嵌入式]
 categories: [Python]
 ---

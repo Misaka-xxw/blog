@@ -1,6 +1,7 @@
 ---
 title: 最近公共祖先（LCA）倍增法
 date: 2025-02-01 15:10:14
+updated: "2025-02-03T21:10:14+08:00"
 tags: [数据结构与算法, 树, LCA]
 categories: [数据结构与算法]
 mathjax: true
